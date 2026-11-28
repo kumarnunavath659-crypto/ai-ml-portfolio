@@ -4,6 +4,10 @@
 
 A learning portfolio exploring applied machine learning, natural language processing and electrical demand forecasting with Python.
 
+## Live demo
+
+[Launch the AI & Machine Learning Lab](https://ai-ml-portfolio-kumar.streamlit.app)
+
 ## Projects
 
 | Project | Method | Data |
@@ -41,8 +45,8 @@ See each project README for usage and limitations.
 
 ## Status
 
-Educational starter implementations. Runtime testing and deployment are pending. No production readiness or benchmark claims are made.
+Educational starter implementations. The Streamlit dashboard has been deployed; full runtime testing is pending. No production readiness or benchmark claims are made.
 
 ## Interactive dashboard
 
-After installing dependencies, run `streamlit run dashboard.py` to explore all five projects in a browser. For hosting, connect this repository to Streamlit Community Cloud and select `dashboard.py` as the entry point. Deployment and runtime verification are pending.
+After installing dependencies, run `streamlit run dashboard.py` to explore all five projects in a browser. For hosting, connect this repository to Streamlit Community Cloud and select `dashboard.py` as the entry point. The deployed demo is linked above; full runtime verification is pending.
