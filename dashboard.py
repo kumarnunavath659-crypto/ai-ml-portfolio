@@ -25,7 +25,7 @@ from sklearn.ensemble import RandomForestClassifier
 st.set_page_config(page_title="AI/ML Portfolio", page_icon="🤖", layout="wide")
 st.title("AI & Machine Learning Lab")
 st.caption("Portfolio 2.0 • Applied ML experiments and interactive demos")
-project = st.sidebar.radio("Choose a project", ["Resume Analyzer", "Electricity Demand", "Document Chatbot", "Digit Recognition", "Spam Detection"])
+project = st.sidebar.radio("Choose a project", ["Resume Analyzer", "Electricity Demand", "Document Chatbot", "Digit Recognition", "Spam Detection", "Generative AI PDF Chatbot"])
 root = Path(__file__).parent
 
 @st.cache_resource
@@ -46,7 +46,10 @@ def demand_model():
     return RandomForestRegressor(n_estimators=100,random_state=42).fit(np.column_stack([h,temp,w]),y)
 
 st.header(project)
-if project=="Resume Analyzer":
+if project=="Generative AI PDF Chatbot":
+    from pdf_rag import render
+    render()
+elif project=="Resume Analyzer":
     resume=st.text_area("Resume text")
     job=st.text_area("Job description")
     if st.button("Compare"):
