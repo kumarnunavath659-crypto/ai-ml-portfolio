@@ -50,3 +50,7 @@ Educational starter implementations. The Streamlit dashboard has been deployed; 
 ## Interactive dashboard
 
 After installing dependencies, run `streamlit run dashboard.py` to explore all five projects in a browser. For hosting, connect this repository to Streamlit Community Cloud and select `dashboard.py` as the entry point. The deployed demo is linked above; full runtime verification is pending.
+
+## PDF question answering
+
+The dashboard includes PDF retrieval using TF-IDF and optional document-specific latent semantic analysis (TruncatedSVD), with extractive answers and page references. Optional OpenAI API mode uses embeddings and generated answers with user consent and a user-provided key. API charges may apply. Local retrieval was demonstrated; the LSA upgrade and API mode require further runtime testing. Text PDFs only; first 50 pages and 150 passages.
