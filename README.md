@@ -42,3 +42,7 @@ See each project README for usage and limitations.
 ## Status
 
 Educational starter implementations. Runtime testing and deployment are pending. No production readiness or benchmark claims are made.
+
+## Interactive dashboard
+
+After installing dependencies, run `streamlit run dashboard.py` to explore all five projects in a browser. For hosting, connect this repository to Streamlit Community Cloud and select `dashboard.py` as the entry point. Deployment and runtime verification are pending.
